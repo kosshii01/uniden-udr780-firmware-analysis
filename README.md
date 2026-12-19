@@ -16,6 +16,11 @@ Read-only reverse engineering of the manufacturer-distributed UDR777HD / UDR780H
 
 - Final audit: two indirectly registered codec task entries were manually defined and successfully decompiled (2,740 recognized functions total, 2,738 ordinary C outputs, two partial C outputs with manually verified branches). The TX task has a conditional 30-frame period and QP-like lower bound 24; it does not reproduce the exact observed IDR QP 31 and 4.111 Mbps. This read-only analysis phase is concluded; domestic firmware and physical compatibility tests remain pending.
 
+## Phase 2 — camera control (2026-12-20)
+
+- Reopened the 2,740-function Ghidra project read-only; 18 selected functions re-decompiled successfully. Traced resolution selection through shared per-camera state into RF control data construction, and identified the corresponding receive-side camera capability information.
+- No explicit arbitrary bitrate/QP/GOP setting or camera OTA update chain was identified in the examined control paths. P2P quality-related behavior remains a candidate, not proof of SD recording bitrate control. See [Phase 2 Japanese report](PHASE2.ja.md).
+
 ## Files
 
 - [Japanese technical report](REPORT.ja.md)
