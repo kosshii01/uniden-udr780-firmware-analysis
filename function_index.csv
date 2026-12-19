@@ -2006,11 +2006,11 @@ address,body_bytes,direct_callee_count,decompile_status
 800aad94,80,1,ok
 800aade4,608,1,ok
 800ab2fc,92,0,ok
-800ab360,352,6,normalize_ok_no_c
+800ab360,352,6,partial_c_manual_dispatch
 800ab4c0,612,1,ok
 800ab7b4,428,3,ok
 800ab960,248,8,ok
-800aba58,336,4,normalize_ok_no_c
+800aba58,336,4,partial_c_manual_dispatch
 800abca4,52,2,ok
 800abcd8,520,0,ok
 800abee0,5484,3,ok
