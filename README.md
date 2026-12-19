@@ -14,11 +14,14 @@ Read-only reverse engineering of the manufacturer-distributed UDR777HD / UDR780H
 
 - Ten domestic-model ASF recordings were inspected without transcoding: 6,120 slice headers, QP 24–31, all 210 IDR frames at QP 31, and near-30-frame GOPs. Average video bitrate is 4.111 Mbps. A fixed ASF header bitrate value (2,443,182 bps) matches two overseas firmware templates but is below the observed rate; it is not the encoder target. No private footage or file identifiers are included.
 
+- Final audit: two indirectly registered codec task entries were manually defined and successfully decompiled (2,740 recognized functions total, 2,738 ordinary C outputs, two partial C outputs with manually verified branches). The TX task has a conditional 30-frame period and QP-like lower bound 24; it does not reproduce the exact observed IDR QP 31 and 4.111 Mbps. This read-only analysis phase is concluded; domestic firmware and physical compatibility tests remain pending.
+
 ## Files
 
 - [Japanese technical report](REPORT.ja.md)
 - [Read-only inspection script](inspect_firmware.py)
 - [Ghidra setup and export instructions](REPRODUCE.md)
+- [Final function index](function_index.csv)
 
 The repository intentionally does **not** redistribute vendor firmware, full vendor-derived assembly/decompiled source, device credentials, personal recordings or private identifiers.
 
