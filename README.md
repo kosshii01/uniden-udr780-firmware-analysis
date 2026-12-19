@@ -12,6 +12,8 @@ Read-only reverse engineering of the manufacturer-distributed UDR777HD / UDR780H
 - Native H.264 resolution settings explicitly include 1920×1072 and 1280×720. The generated SPS uses profile_idc 66 (Baseline).
 - The RF receive-to-ASF recording path shares a ring buffer between receiver and recorder. The traced path packetizes received video instead of directly invoking re-encoding. A separate TX encoder task contains adaptive size-based compression control; its connection to the recording source, exact rate units, and applicability to the domestic model are unverified.
 
+- Ten domestic-model ASF recordings were inspected without transcoding: 6,120 slice headers, QP 24–31, all 210 IDR frames at QP 31, and near-30-frame GOPs. Average video bitrate is 4.111 Mbps. A fixed ASF header bitrate value (2,443,182 bps) matches two overseas firmware templates but is below the observed rate; it is not the encoder target. No private footage or file identifiers are included.
+
 ## Files
 
 - [Japanese technical report](REPORT.ja.md)
