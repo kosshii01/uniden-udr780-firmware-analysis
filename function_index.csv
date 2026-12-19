@@ -2472,8 +2472,10 @@ address,body_bytes,direct_callee_count,decompile_status
 800d13a4,84,0,ok
 800d13f8,280,3,ok
 800d151c,32,1,ok
+800d153c,1832,10,ok_manual_entry
 800d1d78,332,4,ok
 800d1ec4,32,1,ok
+800d1ee4,1072,7,ok_manual_entry
 800d2314,456,6,ok
 800d25dc,444,4,ok
 800d2a00,224,6,ok
