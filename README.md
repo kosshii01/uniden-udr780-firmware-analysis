@@ -10,7 +10,7 @@ Read-only reverse engineering of the manufacturer-distributed UDR777HD / UDR780H
 - SD capacity classification includes boundaries near 64, 128, 256 and 512 GB. The function takes a different classification branch above the highest boundary; this does not establish that 512 GB or 1 TB cards work.
 - An overwrite recording initialization routine attempts to retain about 500 MiB of free space before capture.
 - Native H.264 resolution settings explicitly include 1920×1072 and 1280×720. The generated SPS uses profile_idc 66 (Baseline).
-- Local H.264 compression and radio video rate/quality control routines are present. The exact achievable local recording bitrate and complete encoder register semantics remain unverified.
+- The RF receive-to-ASF recording path shares a ring buffer between receiver and recorder. The traced path packetizes received video instead of directly invoking re-encoding. A separate TX encoder task contains adaptive size-based compression control; its connection to the recording source, exact rate units, and applicability to the domestic model are unverified.
 
 ## Files
 
